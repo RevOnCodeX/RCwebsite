@@ -81,12 +81,12 @@ const Hero = () => {
     >
       {/* Interactive Spline Background */}
       {!isTouchDevice && (
-        <div className="absolute inset-0 pointer-events-none bg-[#111827]">
+        <div className="absolute inset-0 pointer-events-none bg-neutral-950">
           <SplineErrorBoundary>
             {/* Spinner shown until Spline fires onLoad */}
             {!splineLoaded && (
               <div className="absolute inset-0 flex items-center justify-center">
-                <div className="w-10 h-10 border-2 border-blue-500/30 border-t-blue-500 rounded-full animate-spin" />
+                <div className="w-10 h-10 border-2 border-orange-500/30 border-t-orange-500 rounded-full animate-spin" />
               </div>
             )}
             <Spline
@@ -96,31 +96,26 @@ const Hero = () => {
             />
           </SplineErrorBoundary>
 
-          <div
-            className="absolute inset-0 pointer-events-none"
-            style={{
-              background:
-                "radial-gradient(circle at center, rgba(26, 38, 60, 0.9) 0px, rgba(26, 36, 58, 0.9) 100px, rgba(27, 38, 62, 0.7) 200px, rgba(17,24,39,0.7) 100%)"
-            }}
-          />
         </div>
       )}
 
       <div className="container mx-auto px-4 z-10 font-body">
         <div className="max-w-2xl mx-auto text-center">
-          <div className="inline-flex items-center mb-4 px-3 py-1 bg-blue-900/30 rounded-full border border-blue-500/30">
+          <div className="inline-flex items-center mb-4 px-3 py-1 bg-orange-900/30 rounded-full border border-orange-500/30">
             <Zap size={16} className="text-yellow-400 mr-2" />
-            <span className="text-sm text-blue-400">
-              Building the future, one circuit at a time, since 2017.
+            <span className="text-sm text-orange-400">
+              Building the future, one circuit at a time, since 2020.
             </span>
           </div>
 
-          <img src={CenterLogo} alt="Footer Logo" className="block mx-auto w-auto h-auto" />
-          <br />
+          <img
+            src={CenterLogo}
+            alt="Robotics Club Logo"
+            className="block mx-auto w-full max-w-[550px] h-auto object-contain"
+          />
 
-          <p className="text-xl text-gray-300 mb-8">
-            Join our community of innovators and problem-solvers as we explore the
-            exciting world of electronics and robotics through workshops and competitions.
+          <p className="text-xl text-neutral-300 mb-8 max-w-xl mx-auto">
+            We are a community of creators, thinkers, and builders at VIT Chennai, turning wild ideas into working machines. Dive into robotics, AI, and automation with us.
           </p>
 
           <div className="flex flex-col sm:flex-row justify-center gap-4">
@@ -128,12 +123,12 @@ const Hero = () => {
               href="https://linktr.ee/elecrobocommunity"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-3 bg-blue-600 hover:bg-blue-700 rounded-md transition-all hover:shadow-lg hover:shadow-blue-500/20 text-lg font-medium font-heading"
+              className="px-8 py-3 bg-orange-600 hover:bg-orange-700 rounded-md transition-all hover:shadow-lg hover:shadow-orange-500/20 text-lg font-medium font-heading"
             >
               Join Our Club
             </a>
             <button
-              className="px-8 py-3 bg-gray-800 hover:bg-gray-700 rounded-md border border-gray-700 transition-all hover:border-blue-500/50 text-lg font-medium font-heading"
+              className="px-8 py-3 bg-neutral-900 hover:bg-neutral-800 rounded-md border border-neutral-800 transition-all hover:border-orange-500/50 text-lg font-medium font-heading"
               onClick={() => navigate('/events')}
             >
               Explore Events

@@ -21,11 +21,6 @@ const Header = () => {
     setIsMenuOpen(!isMenuOpen);
   };
 
-  const handleSorClick = () => {
-    setIsMenuOpen(false);
-    navigate('/sor');
-  };
-
   const navItems = [
     { label: 'Home', path: '/' },
     { label: 'events', path: '/events' },
@@ -40,7 +35,7 @@ const Header = () => {
     <>
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          isScrolled ? 'bg-gray-900/95 backdrop-blur-sm shadow-lg' : 'bg-transparent'
+          isScrolled ? 'bg-neutral-950/95 backdrop-blur-sm shadow-lg' : 'bg-transparent'
         }`}
       >
         <div className="container mx-auto px-4 py-4 flex justify-between items-center">
@@ -56,33 +51,17 @@ const Header = () => {
               <Link
                 key={label}
                 to={path}
-                className="text-gray-300 hover:text-orange-500 transition-colors capitalize font-heading"
+                className="text-neutral-300 hover:text-orange-500 transition-colors capitalize font-heading"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {label}
               </Link>
             ))}
 
-            {/* SOR Button */}
-            <button
-              onClick={handleSorClick}
-              className="px-4 py-2 bg-blue-600 hover:bg-orange-700 rounded-md transition-colors font-heading text-white"
-            >
-              SOR
-            </button>
-
-            {/* XLR8 Button */}
-            <Link
-              to="/xlr8"
-              className="px-4 py-2 bg-blue-600 hover:bg-orange-700 rounded-md transition-colors font-heading"
-            >
-              XLR8
-            </Link>
-
           </nav>
 
           {/* Mobile Menu Toggle */}
-          <button className="md:hidden text-gray-300" onClick={toggleMenu}>
+          <button className="md:hidden text-neutral-300" onClick={toggleMenu}>
             {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>

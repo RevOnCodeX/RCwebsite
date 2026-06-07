@@ -16,39 +16,49 @@ const resources = [
 ];
 
 const legalLinks = [
-  { label: 'Institute Technical Council', href: 'https://tech-iitb.org' },
-  { label: 'Institute Website', href: 'https://www.iitb.ac.in' },
-  {
-    label: 'SAC Constitution, IIT Bombay',
-    href: 'https://gymkhana.iitb.ac.in/SAC-Constitution-March-2018.pdf',
-  },
-  {
-    label: 'Students Gymkhana, IIT Bombay',
-    href: 'https://gymkhana.iitb.ac.in/',
-  },
+  { label: 'VIT Chennai Website', href: 'https://chennai.vit.ac.in/' },
 ];
 
 const socialPlatforms = [
   {
     name: 'Instagram',
-    href: 'https://instagram.com/erc.iitb',
+    href: 'https://www.instagram.com/robotics_club_vitc/',
     icon: 'instagram',
   },
   {
-    name: 'GitHub',
-    href: 'https://github.com/erciitb',
-    icon: 'github',
-  },
-  {
     name: 'LinkedIn',
-    href: 'https://www.linkedin.com/company/erc-iitb/',
+    href: 'https://in.linkedin.com/company/robotics-club-vitc',
     icon: 'linkedin',
   },
 ];
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 border-t border-gray-800 text-gray-400">
+    <footer className="bg-neutral-950 border-t border-neutral-900 text-neutral-400">
+      {/* Stats Section */}
+      <div className="bg-orange-600/10 border-b border-orange-500/20 py-12 text-center">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-heading font-bold mb-8 text-white">Discover Our Activeness</h2>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div>
+              <div className="text-4xl font-bold text-orange-400 mb-2 hover:scale-110 transition-transform">175+</div>
+              <div className="text-neutral-300 font-medium">Members</div>
+            </div>
+            <div>
+              <div className="text-4xl font-bold text-orange-400 mb-2 hover:scale-110 transition-transform">75+</div>
+              <div className="text-neutral-300 font-medium">Projects Completed</div>
+            </div>
+            <div>
+              <div className="text-4xl font-bold text-orange-400 mb-2 hover:scale-110 transition-transform">6</div>
+              <div className="text-neutral-300 font-medium">Departments</div>
+            </div>
+            <div>
+              <div className="text-4xl font-bold text-orange-400 mb-2 hover:scale-110 transition-transform">15+</div>
+              <div className="text-neutral-300 font-medium">Ongoing Projects</div>
+            </div>
+          </div>
+        </div>
+      </div>
 
       <div className="container mx-auto px-6 py-16">
 
@@ -61,14 +71,12 @@ const Footer = () => {
               <img
                 src={FooterLogo}
                 alt="Footer Logo"
-                className="h-27 w-auto"
+                className="h-20 w-auto"
               />
             </div>
 
             <p className="text-sm mb-6 leading-relaxed">
-              Empowering students to explore the exciting world of electronics
-              and robotics through hands-on projects, competitions,
-              and collaborative learning.
+              Building the future of automation and robotics at VIT Chennai, one line of code and one circuit at a time.
             </p>
 
             {/* Social Icons */}
@@ -80,7 +88,7 @@ const Footer = () => {
                   href={platform.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-gray-400 hover:text-orange-400 transition-colors"
+                  className="text-neutral-400 hover:text-orange-400 transition-colors"
                 >
 
                   <span className="sr-only">
@@ -170,18 +178,27 @@ const Footer = () => {
               ))}
 
             </ul>
+            
+            <div className="mt-8">
+              <a 
+                href="/admin/login" 
+                className="inline-flex items-center justify-center px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white text-sm font-semibold rounded-lg shadow-lg shadow-red-600/20 transition-all hover:-translate-y-0.5 hover:shadow-red-600/40"
+              >
+                Admin Login
+              </a>
+            </div>
           </div>
         </div>
 
         {/* Footer Bottom */}
-        <div className="mt-12 pt-8 border-t border-gray-800 text-center md:text-left md:flex md:items-center md:justify-between">
+        <div className="mt-12 pt-8 border-t border-neutral-900 text-center md:text-left md:flex md:items-center md:justify-between">
 
-          <p className="text-sm text-gray-500 mb-4 md:mb-0">
-            &copy; {new Date().getFullYear()} Electronics & Robotics Club,
-            IIT Bombay. All rights reserved.
+          <p className="text-sm text-neutral-500 mb-4 md:mb-0">
+            &copy; {new Date().getFullYear()} Robotics Club,
+            VIT Chennai. All rights reserved.
           </p>
 
-          <div className="text-sm text-gray-500 flex items-center justify-center md:justify-end">
+          <div className="text-sm text-neutral-500 flex items-center justify-center md:justify-end">
             <span>Made with</span>
 
             <Heart
@@ -189,7 +206,7 @@ const Footer = () => {
               className="mx-1 text-orange-600"
             />
 
-            <span>by ERC Team 2025-26</span>
+            <span>by Robotics Club Team 2025-26</span>
           </div>
 
         </div>

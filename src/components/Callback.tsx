@@ -28,7 +28,7 @@ const Callback: React.FC = () => {
       .then(userData => {
         Cookies.set('sso_user', JSON.stringify(userData), { expires: 1 / 24 })
         window.history.replaceState({}, '', '/callback')
-        navigate('/sor') // redirect to SOR page after login
+        navigate('/') // redirect to home page after login
       })
       .catch(() => {
         setStatus('Login failed. Please try again.')
@@ -36,8 +36,8 @@ const Callback: React.FC = () => {
   }, [])
 
   return (
-    <div className="min-h-screen bg-gray-900 text-white flex items-center justify-center">
-      <p className="text-gray-300 text-lg">{status}</p>
+    <div className="min-h-screen bg-neutral-950 text-white flex items-center justify-center">
+      <p className="text-neutral-300 text-lg">{status}</p>
     </div>
   )
 }

@@ -61,12 +61,12 @@ const Projects = () => {
     : projectsData.filter(project => project.category === filter);
 
   return (
-    <section id="projects" className="py-20 bg-gray-900">
+    <section id="projects" className="py-20 bg-neutral-950">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl font-bold mb-4 font-heading">Our Projects</h2>
-          <div className="w-24 h-1 bg-blue-500 mx-auto mb-8"></div>
-          <p className="max-w-3xl mx-auto text-gray-300 text-lg">
+          <div className="w-24 h-1 bg-orange-500 mx-auto mb-8"></div>
+          <p className="max-w-3xl mx-auto text-neutral-300 text-lg">
             Explore some of our innovative projects that combine electronics, programming, and mechanical design to solve real-world problems.
           </p>
           
@@ -78,8 +78,8 @@ const Projects = () => {
                 onClick={() => setFilter(category)}
                 className={`px-5 py-2 rounded-full text-sm font-medium transition-all ${
                   filter === category 
-                    ? 'bg-blue-600 text-white' 
-                    : 'bg-gray-800 text-gray-300 hover:bg-gray-700'
+                    ? 'bg-orange-600 text-white' 
+                    : 'bg-neutral-900 text-neutral-300 hover:bg-neutral-800'
                 }  font-heading`}
               >
                 {category.charAt(0).toUpperCase() + category.slice(1)}
@@ -92,7 +92,7 @@ const Projects = () => {
           {filteredProjects.map((project) => (
             <div 
               key={project.id} 
-              className="bg-gray-800 rounded-xl overflow-hidden transition-all hover:transform hover:-translate-y-2 hover:shadow-lg hover:shadow-blue-500/10 group"
+              className="bg-neutral-900 rounded-xl overflow-hidden transition-all hover:transform hover:-translate-y-2 hover:shadow-lg hover:shadow-orange-500/10 group"
             >
               <div className="h-48 overflow-hidden relative">
                 <img 
@@ -105,7 +105,7 @@ const Projects = () => {
                   {project.tags.map((tag, index) => (
                     <span 
                       key={index} 
-                      className="px-2 py-1 bg-gray-900/80 text-xs rounded-full text-blue-400"
+                      className="px-2 py-1 bg-neutral-950/80 text-xs rounded-full text-orange-400"
                     >
                       {tag}
                     </span>
@@ -113,17 +113,17 @@ const Projects = () => {
                 </div>
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-semibold mb-3 group-hover:text-blue-400 transition-colors font-heading">
+                <h3 className="text-xl font-semibold mb-3 group-hover:text-orange-400 transition-colors font-heading">
                   {project.title}
                 </h3>
-                <p className="text-gray-400 mb-4">
+                <p className="text-neutral-400 mb-4">
                   {project.description}
                 </p>
                 <div className="flex justify-between items-center">
-                  <span className="text-sm text-blue-500 capitalize">
+                  <span className="text-sm text-orange-500 capitalize">
                     {project.category}
                   </span>
-                  <button className="flex items-center text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors">
+                  <button className="flex items-center text-sm font-medium text-orange-400 hover:text-orange-300 transition-colors">
                     <span className="mr-1">View Details</span>
                     <ExternalLink size={16} />
                   </button>
@@ -134,7 +134,7 @@ const Projects = () => {
         </div>
         
         <div className="text-center mt-12">
-          <button className="px-6 py-3 bg-gray-800 hover:bg-gray-700 rounded-md border border-gray-700 hover:border-blue-500/50 transition-all font-medium inline-flex items-center">
+          <button className="px-6 py-3 bg-neutral-900 hover:bg-neutral-800 rounded-md border border-neutral-800 hover:border-orange-500/50 transition-all font-medium inline-flex items-center">
             <Code size={18} className="mr-2" />
             View All Projects on GitHub
           </button>

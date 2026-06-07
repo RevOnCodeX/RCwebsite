@@ -1,0 +1,6 @@
+import{d as l,n as c,l as i,r as s,j as e}from"./index-BOEgxG3i.js";/**
+ * @license lucide-react v0.344.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const d=l("ArrowLeft",[["path",{d:"m12 19-7-7 7-7",key:"1l729n"}],["path",{d:"M19 12H5",key:"x3x0zl"}]]),m=()=>{const{slug:r}=c(),a=i(),[o,n]=s.useState("Loading...");return s.useEffect(()=>{r&&fetch(`/blogs/${r}.html`).then(t=>{if(!t.ok)throw new Error("Not found");return t.text()}).then(t=>n(t)).catch(()=>n('<p class="text-red-500">Blog not found or failed to load.</p>'))},[r]),e.jsx("section",{className:"py-20 bg-neutral-950 min-h-screen",children:e.jsxs("div",{className:"container mx-auto px-4",children:[e.jsx("div",{className:"mb-10",children:e.jsxs("button",{onClick:()=>a(-1),className:"inline-flex items-center px-4 py-2 bg-neutral-900 text-gray-200 hover:text-white hover:bg-neutral-800 rounded transition",children:[e.jsx(d,{className:"mr-2",size:16}),"Back"]})}),e.jsx("div",{className:"bg-gradient-to-br from-orange-900/30 to-orange-900/30 p-8 rounded-xl border border-orange-500/20 shadow-xl",children:e.jsx("div",{className:"prose prose-invert max-w-none",dangerouslySetInnerHTML:{__html:o}})})]})})};export{m as default};

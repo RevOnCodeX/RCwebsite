@@ -61,7 +61,7 @@ const Resources = () => {
   const renderCard = (item: any) => (
     <div
       key={item.id}
-      className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-2xl overflow-hidden border border-gray-700 hover:border-blue-500/40 transition-all duration-300 hover:shadow-xl hover:shadow-blue-500/10"
+      className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-2xl overflow-hidden border border-neutral-800 hover:border-orange-500/40 transition-all duration-300 hover:shadow-xl hover:shadow-orange-500/10"
     >
       <div className="h-48 overflow-hidden">
         <img
@@ -73,7 +73,7 @@ const Resources = () => {
 
       <div className="p-6">
         <h3 className="text-xl font-heading mb-3">{item.title}</h3>
-        <p className="text-gray-400 mb-4">{item.description}</p>
+        <p className="text-neutral-400 mb-4">{item.description}</p>
         <a
           href={item.link}
           target="_blank"
@@ -88,15 +88,15 @@ const Resources = () => {
   );
 
   return (
-    <section id="resources" className="py-20 bg-gray-900">
+    <section id="resources" className="py-20 bg-neutral-950">
       <div className="container mx-auto px-4">
 
         {/* Tutorials Section */}
         <div id="tutorials" className="text-center mb-16">
           <h2 className="text-4xl font-heading mb-4">Learning Resources</h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-orange-600 mx-auto mb-8 rounded-full"></div>
-          <p className="max-w-3xl mx-auto text-gray-300 text-lg mb-10">
-            Dive into curated tutorials and guides to strengthen your understanding in electronics and robotics.
+          <div className="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-600 mx-auto mb-8 rounded-full"></div>
+          <p className="max-w-3xl mx-auto text-neutral-300 text-lg mb-10">
+            Dive into curated tutorials and guides to strengthen your understanding in robotics.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {resourcesData.map(renderCard)}
@@ -106,8 +106,8 @@ const Resources = () => {
         {/* Workshop Materials Section */}
         <div id="workshops" className="text-center mt-20">
           <h2 className="text-4xl font-heading mb-4">Workshop Materials</h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-orange-500 mx-auto mb-8 rounded-full"></div>
-          <p className="max-w-2xl mx-auto text-gray-300 text-lg mb-10">
+          <div className="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-500 mx-auto mb-8 rounded-full"></div>
+          <p className="max-w-2xl mx-auto text-neutral-300 text-lg mb-10">
             Access recordings, slides, and documentation from our technical workshops.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
@@ -117,14 +117,14 @@ const Resources = () => {
 
         {/* Call-to-Action */}
         <div className="mt-20 text-center max-w-3xl mx-auto">
-          <div className="bg-gradient-to-r from-blue-900/30 to-orange-900/30 p-0.5 rounded-xl">
-            <div className="bg-gray-900 p-8 rounded-xl">
+          <div className="bg-gradient-to-r from-orange-900/30 to-orange-900/30 p-0.5 rounded-xl">
+            <div className="bg-neutral-950 p-8 rounded-xl">
               <h3 className="text-2xl font-bold mb-4">Need some Resources?</h3>
-              <p className="text-gray-300 mb-6">
+              <p className="text-neutral-300 mb-6">
                 Contact us for specialized learning materials tailored to your project needs.
               </p>
               <Link to="/contact#cus">
-                <button className="px-8 py-3 bg-blue-600 hover:bg-orange-500 rounded-lg font-medium transition-all duration-300 transform hover:-translate-y-0.5">
+                <button className="px-8 py-3 bg-orange-600 hover:bg-orange-500 rounded-lg font-medium transition-all duration-300 transform hover:-translate-y-0.5">
                   Request Resources
                 </button>
               </Link>

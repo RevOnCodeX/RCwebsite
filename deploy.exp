@@ -1,0 +1,15 @@
+#!/usr/bin/expect -f
+set timeout -1
+spawn npx surge ./dist vit-robotics-club.surge.sh
+expect {
+    "email:" {
+        send "vitroboticsclub123@gmail.com\r"
+        expect "password:"
+        send "Robot1234!!\r"
+        exp_continue
+    }
+    "Success!" {
+        exit 0
+    }
+    eof
+}
